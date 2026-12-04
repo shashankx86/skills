@@ -20,6 +20,8 @@ Add `-g` to install globally. The CLI detects supported agents and installs into
 
 | Skill | Description |
 | --- | --- |
+| [project-docs](skills/project-docs/SKILL.md) | Design and write technical documentation suites. |
+| [project-readme](skills/project-readme/SKILL.md) | Write or audit zero-fluff README files for any stack. |
 | [unslop](skills/unslop/SKILL.md) | Remove AI writing patterns and tighten prose. |
 
 ## Add a skill
